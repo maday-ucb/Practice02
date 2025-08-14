@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Maday\\MAESTRIA-UCB\\06-Testing\\Practica02\\Practice02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A17C234-8B98-473F-B35A-7EE15903842C}|Practice02\\Practice02.csproj|c:\\maday\\maestria-ucb\\06-testing\\practica02\\practice02\\practice02\\loginuitest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A17C234-8B98-473F-B35A-7EE15903842C}|Practice02\\Practice02.csproj|solutionrelative:practice02\\loginuitest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A17C234-8B98-473F-B35A-7EE15903842C}|Practice02\\Practice02.csproj|c:\\maday\\maestria-ucb\\06-testing\\practica02\\practice02\\practice02\\loginservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A17C234-8B98-473F-B35A-7EE15903842C}|Practice02\\Practice02.csproj|solutionrelative:practice02\\loginservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{761CCA2C-3FD2-47EA-8CD0-0AEBD9AF9F4A}|Repositories\\Repositories.csproj|c:\\maday\\maestria-ucb\\06-testing\\practica02\\practice02\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{761CCA2C-3FD2-47EA-8CD0-0AEBD9AF9F4A}|Repositories\\Repositories.csproj|solutionrelative:repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{761CCA2C-3FD2-47EA-8CD0-0AEBD9AF9F4A}|Repositories\\Repositories.csproj|c:\\maday\\maestria-ucb\\06-testing\\practica02\\practice02\\repositories\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{761CCA2C-3FD2-47EA-8CD0-0AEBD9AF9F4A}|Repositories\\Repositories.csproj|solutionrelative:repositories\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A17C234-8B98-473F-B35A-7EE15903842C}|Practice02\\Practice02.csproj|c:\\maday\\maestria-ucb\\06-testing\\practica02\\practice02\\practice02\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A17C234-8B98-473F-B35A-7EE15903842C}|Practice02\\Practice02.csproj|solutionrelative:practice02\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "C:\\Maday\\MAESTRIA-UCB\\06-Testing\\Practica02\\Practice02\\Practice02\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "Practice02\\MSTestSettings.cs",
+              "ToolTip": "C:\\Maday\\MAESTRIA-UCB\\06-Testing\\Practica02\\Practice02\\Practice02\\MSTestSettings.cs",
+              "RelativeToolTip": "Practice02\\MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T03:44:27.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginUITest.cs",
+              "DocumentMoniker": "C:\\Maday\\MAESTRIA-UCB\\06-Testing\\Practica02\\Practice02\\Practice02\\LoginUITest.cs",
+              "RelativeDocumentMoniker": "Practice02\\LoginUITest.cs",
+              "ToolTip": "C:\\Maday\\MAESTRIA-UCB\\06-Testing\\Practica02\\Practice02\\Practice02\\LoginUITest.cs",
+              "RelativeToolTip": "Practice02\\LoginUITest.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAFYAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T04:58:34.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "C:\\Maday\\MAESTRIA-UCB\\06-Testing\\Practica02\\Practice02\\Repositories\\LoginService.cs",
+              "RelativeDocumentMoniker": "Repositories\\LoginService.cs",
+              "ToolTip": "C:\\Maday\\MAESTRIA-UCB\\06-Testing\\Practica02\\Practice02\\Repositories\\LoginService.cs",
+              "RelativeToolTip": "Repositories\\LoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T03:38:50.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Maday\\MAESTRIA-UCB\\06-Testing\\Practica02\\Practice02\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Maday\\MAESTRIA-UCB\\06-Testing\\Practica02\\Practice02\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T03:38:49.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginServiceTests.cs",
+              "DocumentMoniker": "C:\\Maday\\MAESTRIA-UCB\\06-Testing\\Practica02\\Practice02\\Practice02\\LoginServiceTests.cs",
+              "RelativeDocumentMoniker": "Practice02\\LoginServiceTests.cs",
+              "ToolTip": "C:\\Maday\\MAESTRIA-UCB\\06-Testing\\Practica02\\Practice02\\Practice02\\LoginServiceTests.cs",
+              "RelativeToolTip": "Practice02\\LoginServiceTests.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T03:38:16.816Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
